@@ -1,0 +1,30 @@
+---- Minecraft Crash Report ----
+// Who set us up the TNT?
+
+Time: 2026-11-29 14:03:22
+Description: Ticking entity
+
+java.lang.NullPointerException: Cannot invoke "net.minecraft.world.entity.Entity.m_20185_()" because "target" is null
+	at com.github.alexthe666.alexsmobs.entity.EntityCrow.m_8119_(EntityCrow.java:212) ~[alexsmobs-1.22.9.jar%23187!/:1.22.9] {re:classloading}
+	at net.minecraft.world.level.Level.m_46653_(Level.java:479) ~[client-1.20.1-20230612.114412-srg.jar%23293!/:?] {re:classloading}
+
+-- Entity being ticked --
+Details:
+	Entity Type: alexsmobs:crow (com.github.alexthe666.alexsmobs.entity.EntityCrow)
+	Entity's Exact location: 120.50, 64.00, -340.25
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 17.0.8, Microsoft
+	Memory: 512000000 bytes (488 MiB) / 4294967296 bytes (4096 MiB) up to 8589934592 bytes (8192 MiB)
+	Graphics card #0 name: NVIDIA GeForce RTX 3060
+	JVM Flags: 2 total; -Xmx8G -Xms256m
+	Launched Version: forge-47.2.0
+	Mod List: 
+		alexsmobs-1.22.9.jar
+		citadel-2.4.2.jar
+		jei-1.20.1-forge-15.2.0.27.jar
+	Crash Report UUID: 0a1b2c3d-1111-2222-3333-444455556666
+	Server IP: 192.168.178.45:25565

@@ -1,0 +1,2 @@
+[15:00:00] [main/INFO]: Loading Minecraft 1.21.4 with Fabric Loader 0.16.10
+[15:00:02] [main/ERROR]: Mixin apply for mod sodium failed sodium.mixins.json:features.render.world.WorldRendererMixin from mod sodium -> net.minecraft.class_761: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException Critical injection failure

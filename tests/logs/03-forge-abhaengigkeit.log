@@ -1,0 +1,4 @@
+[14:20:00] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, MaxMuster123, --version, 1.20.1, --gameDir, C:\Users\MaxMuster\curseforge\minecraft\Instances\ATM9, --accessToken, ❄❄❄❄❄❄❄❄, --fml.forgeVersion, 47.2.0]
+[14:20:05] [main/ERROR] [net.minecraftforge.fml.loading.ModSorter/LOADING]: Missing or unsupported mandatory dependencies:
+	Mod ID: 'geckolib', Requested by: 'alexsmobs', Expected range: '[4.4.2,)', Actual version: '[MISSING]'
+	Mod ID: 'citadel', Requested by: 'alexsmobs', Expected range: '[2.6.0,2.7)', Actual version: '2.4.2'
